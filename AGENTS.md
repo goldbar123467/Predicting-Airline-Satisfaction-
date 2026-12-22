@@ -1,3 +1,14 @@
+<!-- BEGIN kaggle-strategy-sources -->
+## Kaggle strategy sources
+
+Build original solutions from the competition data and our own experiments. The only external sources for competitive ideas are **Chris Deotte's own work** on [Kaggle](https://www.kaggle.com/cdeotte) and [GitHub](https://github.com/cdeotte). Verify authorship. A link, fork, comment by another author, or high score does not qualify.
+
+- Use an allowed idea as a hypothesis. Record the exact URL or commit, implement it independently, and compare against our baseline on the same folds, seeds or official verifier. Report negative results too.
+- Do not mine other notebooks, discussions, repositories, papers or leaderboards for strategies. Do not import or blend other competitors' code, predictions, model weights, agents, layouts, circuits or submission files, including through cached or repackaged artifacts.
+- Official rules, data, scoring tools, host clarifications and software documentation remain available for factual and operational checks. If no permitted idea fits, investigate our own errors and run an ablation.
+- This applies to every directory, agent, script and scheduled workflow. It supersedes older instructions to scan, harvest, fork or merge public solutions. Keep historical results and credits for provenance only. Preserve stricter project restrictions.
+<!-- END kaggle-strategy-sources -->
+
 ## Six sequential continuation experiments authorized, October 4, 2026
 
 The latest user explicitly requests launching earlier LR cooling plus the next five ideas sequentially and submitting qualifying new high scores. Read `CONTINUATION_SIX_V1_PLAN.md`, `CONTINUATION_SIX_CLOUD_HANDOFF.md`, `configs/continuation_six_v1.json` and `state/continuation_six_v1/progress.json`. The immutable sequence authority is `state/continuation_six_v1/authorization.json`, SHA256 `dc8e2502db03ce4e18fe7b656e0098cfd757ad159157898757ad6c53700df3fe`. Six policies are fixed in advance: linear LR cooling, correction of duplicated decay factors, EMA export, label smoothing, frozen embeddings/preprocessing, head-only continuation. Stage IDs are `fixed_epoch_continuation_01` through `_06`. Each uses twelve new paired H16/E16 fits, dropout .05 held after E4 in both arms, exact full-state E4 gates, all nine outer endpoints and fourteen deterministic startup receipts. No historical control reuse, partial scoring, alpha search or audit reassessment.
